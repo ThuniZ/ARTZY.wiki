@@ -10,6 +10,6 @@ Kan vi använda STRAPI som backend-resurs?
 ### Backend
 - Firebase DB ?
 - Passport för login ?
-- 
+- Two step auth - SPEAKEASY?
 
 ### Frontend
