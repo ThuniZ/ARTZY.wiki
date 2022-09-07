@@ -4,7 +4,7 @@
 
 
 ### Till lärare/kund
-Kan vi använda STRAPI som backend-resurs?
+Kan vi använda STRAPI som backend-resurs? -JA
 
 
 ### Backend
@@ -13,3 +13,4 @@ Kan vi använda STRAPI som backend-resurs?
 - Two step auth - SPEAKEASY?
 
 ### Frontend
+Använder React
